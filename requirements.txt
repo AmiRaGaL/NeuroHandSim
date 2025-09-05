@@ -1,0 +1,7 @@
+pybullet
+numpy
+mne
+muselsl
+pylsl
+scikit-learn
+torch
